@@ -1,6 +1,10 @@
 # Prebuild paperMC 1.20.6 Minecraft server
 
-![Stable](https://img.shields.io/badge/status-stable-brightgreen) 
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-Shell%20%2B%20Python-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
 
 ![Discord](https://dcbadge.limes.pink/api/shield/741265873779818566?compact=true)
 
